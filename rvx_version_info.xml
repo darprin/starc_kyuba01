@@ -1,0 +1,41 @@
+<?xml version="1.0" ?>
+<version_info>
+  <rvx_install/>
+  <rvx_util.url>https://github.com/riscvexpress/rvx_util.git</rvx_util.url>
+  <rvx_util.commit>e8e0016</rvx_util.commit>
+  <rvx_util.date>2026-12-21-11-00</rvx_util.date>
+  <rvx_binary_linux.url>https://github.com/riscvexpress/rvx_binary_linux.git</rvx_binary_linux.url>
+  <rvx_binary_linux.commit>7a56b6f</rvx_binary_linux.commit>
+  <rvx_binary_linux.date>2026-10-16-14-22</rvx_binary_linux.date>
+  <rvx_binary_windows.url>https://github.com/riscvexpress/rvx_binary_windows.git</rvx_binary_windows.url>
+  <rvx_binary_windows.commit>3fee077</rvx_binary_windows.commit>
+  <rvx_binary_windows.date>2026-11-26-08-53</rvx_binary_windows.date>
+  <rvx_synthesizer_linux.url>https://github.com/riscvexpress/rvx_synthesizer_linux.git</rvx_synthesizer_linux.url>
+  <rvx_synthesizer_linux.commit>334b8d7</rvx_synthesizer_linux.commit>
+  <rvx_synthesizer_linux.date>2026-12-21-15-41</rvx_synthesizer_linux.date>
+  <rvx_synthesizer_windows.url>https://github.com/riscvexpress/rvx_synthesizer_windows.git</rvx_synthesizer_windows.url>
+  <rvx_synthesizer_windows.commit>e90e332</rvx_synthesizer_windows.commit>
+  <rvx_synthesizer_windows.date>2026-12-21-15-42</rvx_synthesizer_windows.date>
+  <rvx_devkit.url>https://github.com/riscvexpress/rvx_devkit.git</rvx_devkit.url>
+  <rvx_devkit.commit>392491d</rvx_devkit.commit>
+  <rvx_devkit.date>2026-12-21-15-03</rvx_devkit.date>
+  <rvx_ssw.url>https://github.com/riscvexpress/rvx_ssw.git</rvx_ssw.url>
+  <rvx_ssw.date>2026-12-21-15-03</rvx_ssw.date>
+  <rvx_ssw.commit>bd16719</rvx_ssw.commit>
+  <rvx_hwlib_basic.url>https://github.com/riscvexpress/rvx_hwlib_basic.git</rvx_hwlib_basic.url>
+  <rvx_hwlib_basic.commit>7df1803</rvx_hwlib_basic.commit>
+  <rvx_hwlib_basic.date>2026-12-21-14-58</rvx_hwlib_basic.date>
+  <rvx_platform_example.url>https://github.com/riscvexpress/rvx_platform_example.git</rvx_platform_example.url>
+  <rvx_platform_example.commit>21d7661</rvx_platform_example.commit>
+  <rvx_platform_example.date>2026-12-21-15-30</rvx_platform_example.date>
+  <rvx_hwlib_special.path>hwlib_special</rvx_hwlib_special.path>
+  <rvx_imp_class.url>https://github.com/riscvexpress/rvx_imp_class.git</rvx_imp_class.url>
+  <rvx_imp_class.commit>e3706ec</rvx_imp_class.commit>
+  <rvx_imp_class.date>2026-11-25-13-30</rvx_imp_class.date>
+  <snn_forge.url>https://github.com/riscvexpress/snn-forge.git</snn_forge.url>
+  <snn_forge.commit>12b4f34</snn_forge.commit>
+  <snn_forge.date>2026-12-21-11-01</snn_forge.date>
+  <chip_gauge.url>https://github.com/darprin/chip-gauge.git</chip_gauge.url>
+  <chip_gauge.commit>ac7bb69</chip_gauge.commit>
+  <chip_gauge.date>2026-12-31-15-05</chip_gauge.date>
+</version_info>

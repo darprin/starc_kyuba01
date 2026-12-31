@@ -1,0 +1,8 @@
+update_hwlib_special:
+	rm -rf hwlib_special
+	mkdir hwlib_special
+	cd hwlib_special && cp -r ~/rvx_etri/hwlib_special/starc .
+
+update_platform:
+
+update_from_etri: update_hwlib_special update_platform

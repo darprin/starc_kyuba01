@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<rvx>
+	<ila>
+		<clock>i_rtl.clk_dca_core</clock>
+		<signal>
+			<name>i_fsm_state</name>
+			<width>2</width>
+			<value>i_rtl.i_starc00.i_core.i_fsm.state</value>
+    </signal>
+    <signal>
+			<name>store_lock_state</name>
+			<width>4</width>
+			<value>i_rtl.i_starc00.i_core.i_fsm.store_lock_state</value>
+    </signal>
+    <signal>
+			<name>store_finish</name>
+			<width>1</width>
+			<value>i_rtl.i_starc00.i_core.i_fsm.store_finish</value>
+    </signal>
+	</ila>
+</rvx>
+
